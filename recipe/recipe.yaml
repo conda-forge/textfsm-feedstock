@@ -47,7 +47,7 @@ tests:
       run:
         - pytest
     script:
-      - pytest -vvv tests
+      - pytest -vv tests
     files:
       source:
         - tests/
