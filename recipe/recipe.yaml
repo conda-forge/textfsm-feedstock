@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.1"
+  version: "2.1.2"
 
 package:
   name: textfsm
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/google/textfsm/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b49bdf902fed036184fcd02aa6a97359634325421c1e5bfb088bbbf0f1aa6984
+  sha256: 01bd2187965da32244a8b78883d7dca9c1899e2a855efb5a1750c31e9d60d160
   patches:
     - help-msg.patch
 
@@ -47,7 +47,7 @@ tests:
       run:
         - pytest
     script:
-      - pytest -vvv tests
+      - pytest -vv tests
     files:
       source:
         - tests/
